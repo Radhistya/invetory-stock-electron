@@ -1,0 +1,87 @@
+.finance-in-page {
+ padding: 24px;
+}
+
+.finance-in-title {
+ color: #0f5132;
+ margin-bottom: 20px;
+}
+
+.finance-in-actions {
+ display: flex;
+ justify-content: space-between;
+ gap: 12px;
+ margin-bottom: 16px;
+}
+
+.finance-in-actions input {
+ flex: 1;
+ padding: 8px 12px;
+ border: 1px solid #ccc;
+ border-radius: 6px;
+}
+
+.finance-in-actions button {
+ padding: 8px 14px;
+ background: #0f5132;
+ color: white;
+ border: none;
+ border-radius: 6px;
+ cursor: pointer;
+ font-weight: bold;
+}
+
+.finance-in-actions button:hover {
+ background: #0c4029;
+}
+
+.finance-in-table-container {
+ overflow-x: auto;
+ background: white;
+ border-radius: 8px;
+ box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.finance-in-table {
+ width: 100%;
+ border-collapse: collapse;
+}
+
+.finance-in-table th {
+ background: #e9f7ef;
+ color: #0f5132;
+ padding: 10px 12px;
+ text-align: left;
+ font-weight: bold;
+}
+
+.finance-in-table td {
+ padding: 8px 12px;
+ border-bottom: 1px solid #ddd;
+}
+
+.finance-in-table tr:hover {
+ background: #f9f9f9;
+}
+
+.finance-in-pagination {
+ margin-top: 16px;
+ display: flex;
+ justify-content: center;
+ gap: 12px;
+ align-items: center;
+}
+
+.finance-in-pagination button {
+ padding: 6px 12px;
+ background: #0f5132;
+ color: white;
+ border: none;
+ border-radius: 4px;
+ cursor: pointer;
+}
+
+.finance-in-pagination button:disabled {
+ background: #ccc;
+ cursor: not-allowed;
+}

@@ -1,0 +1,30 @@
+.sidebar {
+ width: 260px;
+ padding: 20px;
+ background: #e9f7ef;
+ border-right: 1px solid #e0e0e0;
+}
+
+.sidebar h2 {
+ color: #0f5132;
+ text-align: center;
+}
+
+.sidebar nav {
+ margin-top: 20px;
+}
+
+.sidebar-link {
+ display: block;
+ padding: 12px 16px;
+ margin-bottom: 8px;
+ border-radius: 6px;
+ font-weight: 600;
+ text-decoration: none;
+ color: #0f5132;
+}
+
+.sidebar-link.active {
+ background: #0f8554;
+ color: white;
+}

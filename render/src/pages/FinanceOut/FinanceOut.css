@@ -1,0 +1,87 @@
+.finance-out-page {
+ padding: 24px;
+}
+
+.finance-out-title {
+ color: #0f5132; /* merah agar beda dengan pemasukan */
+ margin-bottom: 20px;
+}
+
+.finance-out-actions {
+ display: flex;
+ justify-content: space-between;
+ gap: 12px;
+ margin-bottom: 16px;
+}
+
+.finance-out-actions input {
+ flex: 1;
+ padding: 8px 12px;
+ border: 1px solid #ccc;
+ border-radius: 6px;
+}
+
+.finance-out-actions button {
+ padding: 8px 14px;
+ background: #0f5132;
+ color: white;
+ border: none;
+ border-radius: 6px;
+ cursor: pointer;
+ font-weight: bold;
+}
+
+.finance-out-actions button:hover {
+ background: #a71d2a;
+}
+
+.finance-out-table-container {
+ overflow-x: auto;
+ background: white;
+ border-radius: 8px;
+ box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.finance-out-table {
+ width: 100%;
+ border-collapse: collapse;
+}
+
+.finance-out-table th {
+ background: #b5d3a7;
+ color: #0f5132;
+ padding: 10px 12px;
+ text-align: left;
+ font-weight: bold;
+}
+
+.finance-out-table td {
+ padding: 8px 12px;
+ border-bottom: 1px solid #ddd;
+}
+
+.finance-out-table tr:hover {
+ background: #f9f9f9;
+}
+
+.finance-out-pagination {
+ margin-top: 16px;
+ display: flex;
+ justify-content: center;
+ gap: 12px;
+ align-items: center;
+}
+
+.finance-out-pagination button {
+ padding: 6px 12px;
+ background: #c82333;
+ color: white;
+ border: none;
+ border-radius: 4px;
+ cursor: pointer;
+}
+
+.finance-out-pagination button:disabled {
+ background: #ccc;
+ cursor: not-allowed;
+}

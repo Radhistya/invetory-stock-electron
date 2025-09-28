@@ -1,0 +1,87 @@
+.inventory-page {
+ padding: 24px;
+}
+
+.page-title {
+ color: #0f5132;
+ margin-bottom: 20px;
+}
+
+.table-actions {
+ display: flex;
+ justify-content: space-between;
+ gap: 12px;
+ margin-bottom: 16px;
+}
+
+.table-actions input {
+ flex: 1;
+ padding: 8px 12px;
+ border: 1px solid #ccc;
+ border-radius: 6px;
+}
+
+.table-actions button {
+ padding: 8px 14px;
+ background: #0f5132;
+ color: white;
+ border: none;
+ border-radius: 6px;
+ cursor: pointer;
+ font-weight: bold;
+}
+
+.table-actions button:hover {
+ background: #0c4029;
+}
+
+.table-container {
+ overflow-x: auto;
+ background: white;
+ border-radius: 8px;
+ box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.data-table {
+ width: 100%;
+ border-collapse: collapse;
+}
+
+.data-table th {
+ background: #e9f7ef;
+ color: #0f5132;
+ padding: 10px 12px;
+ text-align: left;
+ font-weight: bold;
+}
+
+.data-table td {
+ padding: 8px 12px;
+ border-bottom: 1px solid #ddd;
+}
+
+.data-table tr:hover {
+ background: #f9f9f9;
+}
+
+.pagination {
+ margin-top: 16px;
+ display: flex;
+ justify-content: center;
+ gap: 12px;
+ align-items: center;
+}
+
+.pagination button {
+ padding: 6px 12px;
+ background: #0f5132;
+ color: white;
+ border: none;
+ border-radius: 4px;
+ cursor: pointer;
+}
+
+.pagination button:disabled {
+ background: #ccc;
+ cursor: not-allowed;
+}
